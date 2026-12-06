@@ -88,6 +88,7 @@ csc /target:library File.cs
 + [Tempo Specializer - A Partial Evaluator for C](https://phoenix.labri.fr/software/tempo/)
 + [Default and {}](https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/)
 + [C++ needs to catch up](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
++ [Polars execution engine](https://ibexlang.org/polars.html)
 ===
 Creating dynamically sized arrays at run-time is done using std::vector<T>
 
