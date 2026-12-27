@@ -61,6 +61,7 @@ csc /target:library File.cs
 + [xmake](https://github.com/xmake-io/xmake) - build utility
 + [virtual machine that runs C in the browser](https://vasyop.github.io/miniC-hosting)
 + [Single Instruction C compiler](https://github.com/xoreaxeaxeax/movfuscator)
++ [Faster than light compiler](https://rysana.com/ftlc)
 + [High Performance Garbage Collector](https://v8.dev/blog/high-performance-cpp-gc)
 + [C++23: Removing garbage collection support](https://www.sandordargo.com/blog/2023/11/01/cpp23-garbage-collection)
 + [A garbage collector for C and C++](https://hboehm.info/gc/)
