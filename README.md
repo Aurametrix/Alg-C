@@ -424,8 +424,7 @@ see also [Zstd before FB](https://github.com/luben/zstd-jni)
 + [C++: The Documentary](https://herbsutter.com/2026/06/04/c-the-documentary-released-today/)
 + [Threadsanitizer](https://theconsensus.dev/p/2026/09/06/data-races-and-the-limits-of-threadsanitizer-in-c-and-go.html)
 + [keybites](https://github.com/notaroomba/keybytes)
-  
-+ 
++ [Outperforming Rust HashMap with 300 lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
   
 
 ### Swift
